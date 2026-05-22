@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Registration Form
+        </title>
+          <style>
+            *{
+                padding:0;
+                margin:0;
+            }
+            body{
+                background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url("/album/c_image.jpg") no-repeat;
+                background-size: cover;
+                color: white;
+            }
+            .r_container{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+                /* background-color: blanchedalmond; */
+            }
+            .form_container{
+                background-color: rgb(5, 61, 93);
+            }
+            .r_container .f_container{
+                padding: 10px;
+            }
+            .r_container .form_container .h_container{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background-color: rgb(18, 86, 212);
+
+
+            }
+            .r_container .f_container label{
+                font-size: 20px;
+                /* margin: px 0; */
+            }
+            .r_container .f_container input{
+                font-size: 16px;
+                padding: 5px;
+                margin: 4px;
+                border: 0;
+                border-radius: 5px;
+                outline: none;
+                /* width: 100%; */
+            } 
+            .r_container .f_container .submit_container #sub,#res{
+                font-size: 18px;
+                font-weight: bold;
+                background-color: aqua;
+                /* color: white; */
+
+            }
+          </style>
+        
+    </head>
+    <body>
+        <section class="r_container">
+        <div class="form_container">
+            <div class="h_container">
+                <h2>Registration Form</h2>
+            </div>
+            <div class="f_container">
+            <form method="post" enctype="multipart/form-data">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br>
+            <label for="address">Address:</label><br>
+            <input type="text" id="address" name="address" required><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br>
+            <label for="pass">Password:</label><br>
+            <input type="password" id="pass" name="pass" required><br>
+            <label for="phonenum">PhoneNumber:</label><br>
+            <input type="number" id="phonenum" name="phonenum" required><br>
+            <label for="dob">Date of birth:</label><br>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+            <label for="pname">Program:</label>
+            <select name="country" id="country">
+                <option>Select an Program</option>
+                <option value="BIM">BIM</option>
+                <option value="BCA">BCA</option>
+                <option value="BSC.CSIT">BSC.CSIT</option>
+                <option value="BHM">BHM</option>
+                <option value="BBS">BBS</option>
+            </select><br><br>
+            <label for="gen">Gender:</label><br>
+            <label for="male">Male</label>
+            <input type="radio" name="gen" id="male" value="male">
+            <label for="female">Female</label>
+            <input type="radio" name="gen" id="female" value="female">
+            <label for="gen_other">Other</label>
+            <input type="radio" name="gen" id="other" value="other"><br>
+            <!-- <label for="program">Program:</label><br>
+            <input type="checkbox" id="bca" name="bca" value="bca">
+            <label for="bca">BCA</label>
+            <input type="checkbox" id="bim" name="bim" value="bim">
+            <label for="bim">BIM</label>
+            <input type="checkbox" id="csit" name="csit" value="csit">
+            <label for="csit">CSIT</label> -->
+
+            <br>
+            <label for="message">Message:</label>
+            <br>
+            <textarea name="message" id="message" cols="30" rows="4"></textarea><br>
+            <label for="myflide">Certificate:</label><br>
+            <input type="file" id="myfile" name="myfile"><br><br>
+            <div class="submit_container">
+            <input id="sub"type="submit" value="submit">
+            <input id="res" type="reset" value="reset">
+            </div>
+
+        </form>
+        </div>
+        </div> 
+        </section>
+    </body>
+</html>
